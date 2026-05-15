@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Login</title>
+		<link rel="stylesheet" href="../assets/login.css" />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+		/>
+	</head>
+	<body>
+		<header>
+			<a href="/" class="home"
+				><span class="material-symbols-outlined">home</span></a
+			>
+			<div class="title-container">
+				<span id="title">NEWS</span>
+			</div>
+		</header>
+		<main>
+			<div class="login-box">
+				<form id="form">
+					<label>Login</label>
+					<input
+						type="text"
+						placeholder="Email"
+						id="username"
+						name="username"
+					/>
+					<input
+						type="password"
+						placeholder="Password"
+						id="password"
+						name="password"
+					/>
+					<input type="hidden" name="redirect" value="" />
+					<span id="error-message"></span>
+					<button type="submit" class="submit-button" id="submit">Login</button>
+					<span
+						>Don't have an account? <a href="/registration">Register</a></span
+					>
+				</form>
+			</div>
+		</main>
+		<footer>
+			<span id="footer-text">Anshdeep Bhachoo™</span>
+		</footer>
+		<script src="../scripts/login.js"></script>
+	</body>
+</html>
