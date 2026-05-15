@@ -1,22 +1,4 @@
-# CSCI 2170: Intro to Server-Side Scripting
-
-Fall semester 2025
-
-## Assignment
-
-* Assignment 3
-
-## Developer info
-
-* Full name: Anshdeep Bhachoo
-* B00/B01 number: B00930953
-* Dal email address: an271566@dal.ca
-
-## Gitlab assignment folder
-
-* Link to the Gitlab project folder: https://git.cs.dal.ca/courses/2025-Fall/csci-2170/assignments/a3/bhachoo
-
-## News/Article website 
+#Full stack News/Article website 
 
 This app is a news/article portal that lets users view latest articles from a database. It also allows users to login to view premium articles.
 
