@@ -1,4 +1,4 @@
-#Full stack News/Article website 
+# Full stack News/Article website 
 
 This app is a news/article portal that lets users view latest articles from a database. It also allows users to login to view premium articles.
 
